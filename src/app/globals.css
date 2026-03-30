@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@font-face {
+	font-family: 'Digital Numbers';
+	src: url('/fonts/DigitalNumbers-Regular.woff') format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
 :root {
 	--background: #ffffff;
 	--foreground: #171717;
@@ -10,6 +18,8 @@
 	--color-foreground: var(--foreground);
 	--font-sans: var(--font-geist-sans);
 	--font-mono: var(--font-geist-mono);
+	--font-montserrat: var(--font-montserrat);
+	--font-montserrat-alternates: var(--font-montserrat-alternates);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +33,35 @@ body {
 	background: var(--background);
 	color: var(--foreground);
 	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Login screen gradient overlays (non-standard Tailwind stops) */
+.gradient-hero-overlay {
+	background: linear-gradient(90deg, #00101a 0%, #00101a 25.41%, rgba(0, 16, 26, 0) 100%);
+}
+
+.gradient-bottom-overlay {
+	background: linear-gradient(0deg, #00101a 22.48%, rgba(0, 19, 32, 0) 51.74%);
+}
+
+/* Homepage hero gradient overlay (12deg, different from login's 90deg) */
+.gradient-homepage-overlay {
+	background: linear-gradient(12deg, #00101a 23.7%, rgba(0, 18, 29, 0.46) 38.34%, rgba(0, 19, 32, 0) 48.92%);
+}
+
+/* Kudos page: keyvisual gradient overlay */
+.gradient-kudos-overlay {
+	background: linear-gradient(25deg, #00101A 14.74%, rgba(0, 19, 32, 0) 47.8%);
+}
+
+/* Countdown prelaunch page: fade-in-up animation */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }

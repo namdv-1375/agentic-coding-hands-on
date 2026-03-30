@@ -1,5 +1,13 @@
 {
-	"files.associations": {
-		"wrangler.json": "jsonc"
-	}
+  "chat.customAgentInSubagent.enabled": true,
+  "chat.promptFilesRecommendations": {
+    "momorph.constitution": true,
+    "momorph.implement": true,
+    "momorph.plan": true,
+    "momorph.specify": true,
+    "momorph.tasks": true
+  },
+  "files.associations": {
+    "wrangler.json": "jsonc"
+  }
 }
